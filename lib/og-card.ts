@@ -42,6 +42,6 @@ export const CARD = {
   ink: "#090a0b",
   paper: "#ecedea",
   mute: "#8b918c",
-  bars: ["#f8b010", "#c06810", "#7830b0", "#482078", "#602098", "#401070"],
+  bars: ["#f2ce1b", "#2b3ae0", "#2fb56b", "#e23a4e", "#1f6b45"],
   frameHeight: 372,
 } as const;

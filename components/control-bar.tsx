@@ -54,31 +54,31 @@ export function ControlBar({ locale, labels, theme }: ControlBarProps) {
       href: `/${locale}`,
       label: labels.reel,
       active: page === "",
-      color: "bg-reel-yellow",
+      color: "bg-bar-b",
     },
     {
       href: `/${locale}/work`,
       label: labels.work,
       active: page === "work",
-      color: "bg-reel-violet",
+      color: "bg-bar-r",
     },
     {
       href: `/${locale}/about`,
       label: labels.about,
       active: page === "about",
-      color: "bg-reel-purple",
+      color: "bg-bar-g",
     },
     {
       href: `/${locale}/quote`,
       label: labels.quote,
       active: page === "quote",
-      color: "bg-reel-gold",
+      color: "bg-bar-c",
     },
     {
       href: `/${locale}/contact`,
       label: labels.contact,
       active: page === "contact",
-      color: "bg-reel-plum",
+      color: "bg-bar-y",
     },
   ];
 
