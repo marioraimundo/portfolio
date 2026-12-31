@@ -33,7 +33,7 @@ export function ReelStage({
 
   return (
     <section className="mx-auto w-full max-w-[1440px] px-4 pt-4 sm:px-6 sm:pt-6 lg:px-10">
-      <p className="mb-3 text-[13px] leading-snug tracking-[0.01em] text-mute sm:text-sm">
+      <p className="mb-3 text-[13px] font-bold leading-snug tracking-[0.01em] text-mute sm:text-sm">
         {positioning}
       </p>
 

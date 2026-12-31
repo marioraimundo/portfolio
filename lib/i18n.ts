@@ -31,8 +31,6 @@ const en = {
     fallback: "The reel opens on the original site.",
     positioning: "MOTION DESIGN • 3D ANIMATION • GENERATIVE AI",
   },
-  statement:
-    "I make graphics that have to survive a live match, a 6-second cut and a client review at 11pm. Broadcast packages, brand films, 3D and characters — usually all in the same week.",
   tickerLabel: "Clients",
   work: {
     title: "Work",
@@ -244,8 +242,6 @@ const pt: Dictionary = {
     fallback: "O reel abre no site original.",
     positioning: "MOTION DESIGN • 3D ANIMATION • GENERATIVE AI",
   },
-  statement:
-    "Faço gráficos que precisam sobreviver a um jogo ao vivo, a um corte de 6 segundos e a uma revisão de cliente às 23h. Pacotes de transmissão, filmes de marca, 3D e personagens — normalmente na mesma semana.",
   tickerLabel: "Clientes",
   work: {
     title: "Trabalhos",

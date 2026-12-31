@@ -33,15 +33,6 @@ export default async function Home({
         positioning={dict.hero.positioning}
       />
 
-      <section className="mx-auto max-w-[1440px] px-4 pt-8 sm:px-6 sm:pt-10 lg:px-10">
-        <p
-          data-reveal
-          className="measure text-[clamp(1.15rem,2.1vw,1.6rem)] leading-[1.4] tracking-[-0.01em]"
-        >
-          {dict.statement}
-        </p>
-      </section>
-
       <div data-reveal className="mt-14 sm:mt-16">
         <Ticker label={dict.tickerLabel} locale={locale} />
       </div>
