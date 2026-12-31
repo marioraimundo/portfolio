@@ -1,8 +1,8 @@
 const bars = [
   "bg-reel-yellow",
+  "bg-reel-gold",
   "bg-reel-violet",
   "bg-reel-plum",
-  "bg-reel-gold",
   "bg-reel-purple",
   "bg-reel-deep",
 ];
