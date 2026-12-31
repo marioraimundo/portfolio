@@ -8,11 +8,11 @@ export function isLocale(value: string): value is Locale {
 
 const en = {
   meta: {
-    title: "Mario Raimundo — Motion designer",
+    title: "Mario Raimundo — Motion design, 3D & Generative AI",
     description:
-      "Motion designer, character animator and 3D generalist. Broadcast packages, brand films and 3D for Volkswagen, Shell, Flamengo and CBF.",
+      "Motion design, 3D animation and generative AI. Broadcast packages, brand films, characters and 3D for Volkswagen, Shell, Flamengo and CBF.",
   },
-  role: "Motion designer / Character animator / 3D generalist",
+  role: "Motion design / 3D animation / Generative AI",
   nav: {
     reel: "Reel",
     work: "Work",
@@ -219,11 +219,11 @@ export type Dictionary = typeof en;
 
 const pt: Dictionary = {
   meta: {
-    title: "Mario Raimundo — Motion designer",
+    title: "Mario Raimundo — Motion design, 3D e IA generativa",
     description:
-      "Motion designer, animador de personagens e 3D generalista. Pacotes de transmissão, filmes de marca e 3D para Volkswagen, Shell, Flamengo e CBF.",
+      "Motion design, animação 3D e inteligência artificial generativa. Pacotes de transmissão, filmes de marca, personagens e 3D para Volkswagen, Shell, Flamengo e CBF.",
   },
-  role: "Motion designer / Animador de personagens / 3D generalista",
+  role: "Motion design / Animação 3D / IA generativa",
   nav: {
     reel: "Reel",
     work: "Trabalhos",

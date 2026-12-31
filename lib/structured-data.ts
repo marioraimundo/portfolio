@@ -19,9 +19,9 @@ export function structuredData() {
         url: site.url,
         image: `${site.url}/about/mario-raimundo-2026.jpg`,
         email: `mailto:${site.email}`,
-        jobTitle: "Motion designer",
+        jobTitle: "Motion designer & 3D animator",
         description:
-          "Motion designer, character animator and 3D generalist based in Rio de Janeiro, working across broadcast packages, brand films, 3D and character animation.",
+          "Motion designer, 3D animator and generative AI artist based in Rio de Janeiro, working across broadcast packages, brand films, 3D and character animation.",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Rio de Janeiro",

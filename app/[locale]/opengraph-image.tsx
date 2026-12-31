@@ -3,7 +3,7 @@ import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { CARD, PLAY_ICON, reelFrameDataUri } from "@/lib/og-card";
 
-export const alt = "Mario Raimundo — Motion designer";
+export const alt = "Mario Raimundo — Motion design, 3D & Generative AI";
 export const size = { width: CARD.width, height: CARD.height };
 export const contentType = "image/png";
 
