@@ -27,7 +27,7 @@ export default async function Home({
       <ReelStage
         poster={poster}
         videoSrc="/reel/reel-2026.mp4"
-        videoLoopSrc="/reel/reel-loop.mp4"
+        videoLoopSrc="/reel/reel-loop-2026.mp4"
         name={site.name}
         playLabel={dict.hero.play}
         positioning={dict.hero.positioning}
