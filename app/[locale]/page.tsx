@@ -19,13 +19,14 @@ export default async function Home({
   if (!isLocale(locale)) notFound();
 
   const dict = getDictionary(locale);
-  const poster = "/reel/reel-2025.jpg";
+  const poster = "/reel/reel-2026.jpg";
   const items = toRundownItems(featuredProjects, locale);
 
   return (
     <>
       <ReelStage
         poster={poster}
+        videoSrc="/reel/reel-2026.mp4"
         videoLoopSrc="/reel/reel-loop.mp4"
         name={site.name}
         playLabel={dict.hero.play}

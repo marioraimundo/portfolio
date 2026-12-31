@@ -2,13 +2,13 @@
 
 import Image from "next/image";
 import { useEffect, useState } from "react";
-import { site } from "@/lib/site";
 
 type ReelStageProps = {
   poster: string;
   name: string;
   playLabel: string;
   positioning: string;
+  videoSrc: string;
   videoLoopSrc?: string;
 };
 
@@ -17,6 +17,7 @@ export function ReelStage({
   name,
   playLabel,
   positioning,
+  videoSrc,
   videoLoopSrc,
 }: ReelStageProps) {
   const [playing, setPlaying] = useState(false);
@@ -39,12 +40,16 @@ export function ReelStage({
       <div className="frame relative w-full bg-ink-2">
         <div className="relative aspect-[4/3] bg-ink sm:aspect-video">
           {playing ? (
-            <iframe
-              src={`https://www.youtube-nocookie.com/embed/${site.reelId}?autoplay=1&rel=0&modestbranding=1&playsinline=1&vq=hd2160`}
-              title={`${name} — Reel`}
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              className="absolute inset-0 h-full w-full border-0"
+            <video
+              key="full-reel"
+              src={videoSrc}
+              poster={poster}
+              controls
+              autoPlay
+              playsInline
+              preload="auto"
+              aria-label={`${name} — Reel`}
+              className="absolute inset-0 h-full w-full bg-ink object-contain"
             />
           ) : (
             <>

@@ -10,8 +10,6 @@ export const site = {
   year: 2026,
   portfolioUrl: "https://marioraimundo.myportfolio.com/",
   contactUrl: "https://marioraimundo.myportfolio.com/contact",
-  reelUrl: "https://youtu.be/I4ga8J_1MUk",
-  reelId: "I4ga8J_1MUk",
   whatsapp: "5521995999574",
   email: "mario@raimundo.com.br",
   socials: [
