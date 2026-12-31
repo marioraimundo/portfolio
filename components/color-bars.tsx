@@ -1,10 +1,10 @@
 const bars = [
-  "bg-bar-y",
-  "bg-bar-c",
-  "bg-bar-g",
-  "bg-bar-r",
-  "bg-bar-b",
-  "bg-ink",
+  "bg-reel-yellow",
+  "bg-reel-violet",
+  "bg-reel-plum",
+  "bg-reel-gold",
+  "bg-reel-purple",
+  "bg-reel-deep",
 ];
 
 export function ColorBars({ className = "" }: { className?: string }) {

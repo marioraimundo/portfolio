@@ -14,6 +14,14 @@
   --color-bar-b: #2b3ae0;
   --color-bar-dg: #1f6b45;
 
+  /* Palette sampled from the reel end card: yellow shirt + purple backdrop */
+  --color-reel-yellow: #f8b010;
+  --color-reel-gold: #c06810;
+  --color-reel-violet: #7830b0;
+  --color-reel-purple: #602098;
+  --color-reel-plum: #482078;
+  --color-reel-deep: #401070;
+
   --font-sans: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
   --font-mono: var(--font-jetbrains), ui-monospace, SFMono-Regular, monospace;
 }
