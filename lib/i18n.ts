@@ -29,8 +29,7 @@ const en = {
     label: "Reel",
     format: "16:9 / 25 fps",
     fallback: "The reel opens on the original site.",
-    positioning:
-      "Motion designer / Video Editor / Character Animator / 3D Generalist",
+    positioning: "MOTION DESIGN • 3D ANIMATION • GENERATIVE AI",
   },
   statement:
     "I make graphics that have to survive a live match, a 6-second cut and a client review at 11pm. Broadcast packages, brand films, 3D and characters — usually all in the same week.",
@@ -243,8 +242,7 @@ const pt: Dictionary = {
     label: "Reel",
     format: "16:9 / 25 fps",
     fallback: "O reel abre no site original.",
-    positioning:
-      "Motion designer / Editor de vídeo / Animador de personagens / Generalista 3D",
+    positioning: "MOTION DESIGN • 3D ANIMATION • GENERATIVE AI",
   },
   statement:
     "Faço gráficos que precisam sobreviver a um jogo ao vivo, a um corte de 6 segundos e a uma revisão de cliente às 23h. Pacotes de transmissão, filmes de marca, 3D e personagens — normalmente na mesma semana.",
