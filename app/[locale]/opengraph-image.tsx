@@ -118,7 +118,7 @@ export default async function Image() {
                 color: CARD.mute,
               }}
             >
-              MOTION DESIGN
+              REEL 2026
             </div>
             <div
               style={{
@@ -142,7 +142,7 @@ export default async function Image() {
                 color: CARD.mute,
               }}
             >
-              Motion designer, character animator and 3D generalist
+              Motion design • 3D animation • Generative AI
             </div>
           </div>
 
